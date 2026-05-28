@@ -1,0 +1,522 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shishu Bal Mandir Gomia,Bokaro | Excellence in Education</title>
+    <style>
+        /* --- DESIGN SYSTEM & RESETS --- */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            scroll-behavior: smooth;
+        }
+
+        :root {
+            --primary: #0f2b5c;      /* Deep Academy Navy */
+            --secondary: #b8860b;    /* Prestige Gold */
+            --text-dark: #2d3748;    /* Charcoal Text */
+            --text-light: #f7fafc;   /* Soft Off-White */
+            --bg-light: #f8fafc;     /* Light Section Gray */
+        }
+
+        body {
+            color: var(--text-dark);
+            line-height: 1.6;
+            background-color: #ffffff;
+        }
+
+        /* --- NAVIGATION --- */
+        header {
+            background-color: #ffffff;
+            box-shadow: 0 4px 6px -1px rgba(0,0,0,0.1);
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .nav-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 15px 20px;
+        }
+
+        .logo-area {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            text-decoration: none;
+        }
+
+        .logo-icon {
+            font-size: 2.2rem;
+        }
+
+        .logo-text h1 {
+            font-size: 1.4rem;
+            color: var(--primary);
+            font-weight: 800;
+            letter-spacing: -0.5px;
+        }
+
+        .logo-text p {
+            font-size: 0.75rem;
+            color: var(--secondary);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            font-weight: 600;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 25px;
+            align-items: center;
+        }
+
+        nav ul li a {
+            text-decoration: none;
+            color: var(--text-dark);
+            font-weight: 600;
+            font-size: 0.95rem;
+            transition: color 0.2s;
+        }
+
+        nav ul li a:hover {
+            color: var(--primary);
+        }
+
+        .btn-cta {
+            background-color: var(--secondary);
+            color: white !important;
+            padding: 10px 20px;
+            border-radius: 4px;
+            transition: background 0.2s;
+        }
+
+        .btn-cta:hover {
+            background-color: #966d08;
+        }
+
+        /* --- HERO BANNER --- */
+        .hero {
+            margin-top: 75px;
+            background: linear-gradient(rgba(15, 43, 92, 0.88), rgba(15, 43, 92, 0.85)), 
+                        url("C:\Users\l\OneDrive\Desktop\WhatsApp Image 2026-05-28 at 8.08.24 AM.jpeg") center/cover no-repeat;
+            height: 75vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: white;
+            padding: 0 20px;
+        }
+
+        .hero-content h2 {
+            font-size: 3rem;
+            font-weight: 800;
+            margin-bottom: 15px;
+            letter-spacing: -1px;
+        }
+
+        .hero-content p {
+            font-size: 1.2rem;
+            max-width: 700px;
+            margin: 0 auto 30px auto;
+            color: #e2e8f0;
+        }
+
+        .btn-lg {
+            display: inline-block;
+            background-color: var(--secondary);
+            color: white;
+            text-decoration: none;
+            padding: 14px 32px;
+            font-weight: 700;
+            border-radius: 4px;
+            text-transform: uppercase;
+            font-size: 0.9rem;
+            letter-spacing: 0.5px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+        }
+
+        /* --- STATS BAR --- */
+        .stats-bar {
+            background-color: var(--secondary);
+            color: white;
+            padding: 30px 20px;
+        }
+
+        .stats-grid {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            text-align: center;
+        }
+
+        .stat-item h3 {
+            font-size: 2.5rem;
+            font-weight: 800;
+        }
+
+        .stat-item p {
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            color: #f7fafc;
+        }
+
+        /* --- SECTIONS GENERAL --- */
+        section {
+            padding: 80px 20px;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 2.2rem;
+            color: var(--primary);
+            margin-bottom: 15px;
+            position: relative;
+        }
+
+        .section-title::after {
+            content: '';
+            display: block;
+            width: 50px;
+            height: 3px;
+            background-color: var(--secondary);
+            margin: 10px auto 0 auto;
+        }
+
+        .section-subtitle {
+            text-align: center;
+            color: #718096;
+            max-width: 600px;
+            margin: 0 auto 50px auto;
+        }
+
+        /* --- ABOUT US / PRINCIPAL MESSAGE --- */
+        .about-container {
+            max-width: 1100px;
+            margin: 0 auto;
+            display: flex;
+            gap: 50px;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        .about-img {
+            flex: 1;
+            min-width: 300px;
+            border-radius: 8px;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+        }
+
+        .about-text {
+            flex: 1.5;
+            min-width: 300px;
+        }
+
+        .about-text h3 {
+            color: var(--primary);
+            font-size: 1.5rem;
+            margin-bottom: 15px;
+        }
+
+        .about-text p {
+            margin-bottom: 15px;
+            color: #4a5568;
+        }
+
+        .principal-signature {
+            margin-top: 25px;
+            font-style: italic;
+            font-weight: bold;
+            color: var(--primary);
+        }
+
+        /* --- ACADEMICS CORES --- */
+        .bg-gray {
+            background-color: var(--bg-light);
+        }
+
+        .grid-3 {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+
+        .academic-card {
+            background: white;
+            padding: 40px 30px;
+            border-radius: 6px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.02);
+            border-top: 4px solid var(--primary);
+            transition: transform 0.2s;
+        }
+
+        .academic-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .academic-card h3 {
+            color: var(--primary);
+            margin-bottom: 15px;
+            font-size: 1.3rem;
+        }
+
+        /* --- ADMISSIONS --- */
+        .admission-steps {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .step-row {
+            display: flex;
+            gap: 30px;
+            margin-bottom: 30px;
+            align-items: flex-start;
+        }
+
+        .step-num {
+            background-color: var(--primary);
+            color: white;
+            width: 45px;
+            height: 45px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 50%;
+            font-weight: bold;
+            font-size: 1.2rem;
+            flex-shrink: 0;
+        }
+
+        .step-content h3 {
+            color: var(--primary);
+            margin-bottom: 5px;
+        }
+
+        /* --- CONTACT & FOOTER --- */
+        .contact-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 50px;
+        }
+
+        .info-panel h3 {
+            color: var(--primary);
+            margin-bottom: 20px;
+        }
+
+        .info-link {
+            display: block;
+            margin-bottom: 15px;
+            color: var(--text-dark);
+            text-decoration: none;
+        }
+
+        .contact-form input, .contact-form textarea {
+            width: 100%;
+            padding: 12px;
+            margin-bottom: 15px;
+            border: 1px solid #cbd5e0;
+            border-radius: 4px;
+        }
+
+        .btn-submit {
+            background-color: var(--primary);
+            color: white;
+            border: none;
+            padding: 12px 30px;
+            font-weight: bold;
+            cursor: pointer;
+            border-radius: 4px;
+        }
+
+        footer {
+            background-color: var(--primary);
+            color: #a0aec0;
+            text-align: center;
+            padding: 30px 20px;
+            font-size: 0.9rem;
+            border-top: 4px solid var(--secondary);
+        }
+
+        /* --- RESPONSIVENESS --- */
+        @media (max-width: 768px) {
+            nav { display: none; } /* Simplified for mobile clean render */
+            .hero-content h2 { font-size: 2rem; }
+            .about-container { flex-direction: column; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- NAVIGATION HEADER -->
+    <header>
+        <div class="nav-container">
+            <a href="#" class="logo-area">
+                <div class="logo-icon">🛡️</div>
+                <div class="logo-text">
+                    <h1>SHISHU BAL MANDIR</h1>
+                    <p>School Gomia</p>
+                </div>
+            </a>
+            <nav>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#academics">Academics</a></li>
+                    <li><a href="#admissions">Admissions</a></li>
+                    <li><a href="#contact" class="btn-cta">Enroll Now</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h2>Nurturing Leaders, Inspiring Excellence</h2>
+            <p>A world-class environment fostering academic distinction, creative discovery, and global integrity for students from Kindergarten through Grade 12.</p>
+            <a href="#admissions" class="btn-lg">Begin Enrollment Process</a>
+        </div>
+    </section>
+
+    <!-- QUICK KEY METRICS BAR -->
+    <div class="stats-bar">
+        <div class="stats-grid">
+            <div class="stat-item">
+                <h3>100%</h3>
+                <p>University Placement</p>
+            </div>
+            <div class="stat-item">
+                <h3>12:1</h3>
+                <p>Student-Teacher Ratio</p>
+            </div>
+            <div class="stat-item">
+                <h3>24+</h3>
+                <p>Extracurricular Clubs</p>
+            </div>
+            <div class="stat-item">
+                <h3>15+</h3>
+                <p>Acres of Campus Facilities</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- ABOUT US SECTION -->
+    <section id="about">
+        <h2 class="section-title">Welcome to Our School</h2>
+        <p class="section-subtitle">A tradition of foundational heritage mixed with modern future-ready education structures.</p>
+        
+        <div class="about-container">
+            <img src="C:\Users\l\OneDrive\Desktop\WhatsApp Image 2026-05-28 at 8.08.24 AM.jpeg">
+            <div class="about-text">
+                <h3>A Message From the Principal</h3>
+                <p>Education is the foundation of a bright and successful future. Our mission is to provide affordable and quality education to every student, regardless of their background. We believe that learning should inspire confidence, creativity, discipline, and strong moral values. Our school is committed to creating a safe and supportive environment where students can achieve academic excellence and develop life skills. With dedicated teachers, modern teaching methods, and equal opportunities for all, we aim to prepare students for future challenges and responsible citizenship. We encourage parents and students to work together with the school to build a culture of respect, hard work, and continuous learning. Together, we can shape a better tomorrow.
+
+Naresh Kumar Prajapati
+Principal.</p>
+                <p>Whether your child is discovering fundamental alphabets or completing advanced research labs, they are guided by highly certified mentors dedicated to individual student tracks.</p>
+                <p class="principal-signature">Naresh Kumar Prajapati<br></p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ACADEMICS SECTION -->
+    <section id="academics" class="bg-gray">
+        <h2 class="section-title">Our Academic Pathways</h2>
+        <p class="section-subtitle">Engineered curriculum structured to build confidence and critical foundations across distinct developmental growth phases.</p>
+        
+        <div class="grid-3">
+            <div class="academic-card">
+                <h3>Primary Years (K-5)</h3>
+                <p>Focuses on core literacy, sensory-based mathematical learning framework, basic scientific curiosity, and foundational behavioral socialization.</p>
+            </div>
+            <div class="academic-card">
+                <h3>Middle School (6-8)</h3>
+                <p>Introduces advanced conceptual learning models, departmental specialization tracks, laboratory experimentation, and elective choice structures.</p>
+            </div>
+            <div class="academic-card">
+                <h3>Senior High (9-12)</h3>
+                <p>Comming Soon</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ADMISSIONS SECTION -->
+    <section id="admissions">
+        <h2 class="section-title">Admissions & Enrollment</h2>
+        <p class="section-subtitle">Joining our student roster is a straightforward 3-stage track mapped transparently for families.</p>
+        
+        <div class="admission-steps">
+            <div class="step-row">
+                <div class="step-num">1</div>
+                <div class="step-content">
+                    <h3>Online Inquiry Submission</h3>
+                    <p>Complete the preliminary information form using the contact console below or schedule an in-person guided tour across our facility corridors.</p>
+                </div>
+            </div>
+            <div class="step-row">
+                <div class="step-num">2</div>
+                <div class="step-content">
+                    <h3>Assessment & Interaction</h3>
+                    <p>Prospective students participate in age-appropriate diagnostic entry assessments to understand spatial skill balances and learning alignment needs.</p>
+                </div>
+            </div>
+            <div class="step-row">
+                <div class="step-num">3</div>
+                <div class="step-content">
+                    <h3>Document Board Verification</h3>
+                    <p>Upon positive entry review, upload academic transcripts, immunization records, and complete direct seat confirmation formalities.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT & CONNECT SECTION -->
+    <section id="contact" class="bg-gray">
+        <h2 class="section-title">CONTACT US ON</h2>
+        <p class="section-subtitle">Reach out to our information desk directly for immediate answers regarding schedule calendars, admissions, or administrative operations.</p>
+        
+        <div class="contact-container">
+            <div class="info-panel">
+                <h3>Campus Location</h3>
+                <p class="info-link">📍 Gomia Basti Near durga Mandir</p>
+                <p class="info-link">📞 Office Line: +91 9308547615</p>
+                <p class="info-link">✉️ Admissions: shishubalmandirgomia2255@gmail.com</p>
+                <p class="info-link">🕒 Operational Hours: Mon - Fri (8:00 AM - 4:00 PM)</p>
+            </div>
+            <div class="contact-form">
+                <form onsubmit="alert('Thank you for reaching out! Our admissions office will contact you within 24 business hours.'); return false;">
+                    <input type="text" placeholder="Parent / Guardian Name" required>
+                    <input type="email" placeholder="Email Address Address" required>
+                    <input type="text" placeholder="Target Grade Level for Student" required>
+                    <textarea rows="4" placeholder="Type your specific query here..." required></textarea>
+                    <button type="submit" class="btn-submit">Submit Inquiry Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER MATRICES -->
+    <footer>
+        <p>&copy; 2026 St. Andrews International School. All Educational Rights Reserved. Accredited Board Board of Global Secondary Frameworks.</p>
+    </footer>
+
+</body>
+</html>
